@@ -1,21 +1,28 @@
 # To be allocated / Skill ideas
 ### Garlic
-Aoe aura. <br />
+Aura. <br />
 Deals damage around player in circle shape. <br />
+Low damage. <br />
 Short cooldown. <br />
-Low damage.
+Inspiration: Vampire Survivors, Garlic weapon.
 
 ### Spiral
 Projectile. <br />
 Deals damage to [first enemy/all enemies] in spiral trajectory from the start point. <br />
 Doesn't move with player. <br />
+Moderate damage. <br />
 Moderate cooldown <br />
-Moderate damage.
+Inspiration: Diablo 2/3, Paladin/Crusader Blessed Hammer
 
 # Skills
 ## Flesh Skills
 ### Skill 1
-[detailed description]
+[detailed description] <br />
+[type - Projectile / Aura] <br />
+[important information] <br />
+[damage - low/moderate/high] <br />
+[cooldown - long/moderate/short] <br />
+[inspiration - game name, skill name, additional info]
 
 ### Skill 2
 [detailed description]
