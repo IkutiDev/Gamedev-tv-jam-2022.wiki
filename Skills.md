@@ -1,33 +1,45 @@
+# To be allocated / Skill ideas
+### Garlic
+Aoe aura. <br />
+Deals damage around player in circle shape. <br />
+Short cooldown. <br />
+Low damage.
 
+### Spiral
+Projectile. <br />
+Deals damage to [first enemy/all enemies] in spiral trajectory from the start point. <br />
+Doesn't move with player. <br />
+Moderate cooldown <br />
+Moderate damage.
 
 # Skills
 ## Flesh Skills
-### Garlic
-Deals damage around player in circle shape.
+### Skill 1
+[detailed description]
 
 ### Skill 2
-[Skill name] - [short description] [link to full description]
+[description]
 
 ## Meat Skills
 ### Skill 3
-[Skill name] - [short description] [link to full description]
+[detailed description]
 
 ### Skill 4
-[Skill name] - [short description] [link to full description]
+[description]
 
 ## Bone Skills
 ### Skill 5
-[Skill name] - [short description] [link to full description]
+[description]
 
 ### Skill 6
-[Skill name] - [short description] [link to full description]
+[description]
 
 ## Super Skills
 ### Skill 7
-[Skill name] - [short description] [link to full description]
+[description]
 
 ### Skill 8
-[Skill name] - [short description] [link to full description]
+[description]
 
 ### Skill 9
-[Skill name] - [short description] [link to full description]
+[description]
