@@ -36,23 +36,24 @@ After filling **Revenge Bar**, the last boss is triggered and spawns ahead of pl
 
 ## Skills
 ### Flesh Skills
-**Garlic** - Deals damage to enemies around in circle shape [link to full description]
+**Garlic** - Deals damage to enemies around in circle shape <br />
+[Go to full description ->](https://github.com/IkutiDev/Gamedev-tv-jam-2022/wiki/Skills#garlic)
 
-[Skill name] - [short description] [link to full description]
+[Skill name] - [short description] [link to full description] <br />
 
 ### Meat Skills
-[Skill name] - [short description] [link to full description]
+[Skill name] - [short description] [link to full description] <br />
 
-[Skill name] - [short description] [link to full description]
+[Skill name] - [short description] [link to full description] <br />
 
 ### Bone Skills
-[Skill name] - [short description] [link to full description]
+[Skill name] - [short description] [link to full description] <br />
 
-[Skill name] - [short description] [link to full description]
+[Skill name] - [short description] [link to full description] <br />
 
 ### Super Skills
-[Skill name] - [short description] [link to full description]
+[Skill name] - [short description] [link to full description] <br />
 
-[Skill name] - [short description] [link to full description]
+[Skill name] - [short description] [link to full description] <br />
 
-[Skill name] - [short description] [link to full description]
+[Skill name] - [short description] [link to full description] <br />
