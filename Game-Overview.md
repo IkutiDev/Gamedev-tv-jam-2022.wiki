@@ -36,7 +36,7 @@ After filling **Revenge Bar**, the last boss is triggered and spawns ahead of pl
 
 ## Skills
 ### Flesh Skills
-[Skill name] - [short description] [link to full description]
+**Garlic** - Deals damage to enemies around in circle shape [link to full description]
 
 [Skill name] - [short description] [link to full description]
 
