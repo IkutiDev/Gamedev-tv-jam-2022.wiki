@@ -18,28 +18,28 @@ Moderate damage.
 [detailed description]
 
 ### Skill 2
-[description]
+[detailed description]
 
 ## Meat Skills
 ### Skill 3
 [detailed description]
 
 ### Skill 4
-[description]
+[detailed description]
 
 ## Bone Skills
 ### Skill 5
-[description]
+[detailed description]
 
 ### Skill 6
-[description]
+[detailed description]
 
 ## Super Skills
 ### Skill 7
-[description]
+[detailed description]
 
 ### Skill 8
-[description]
+[detailed description]
 
 ### Skill 9
-[description]
+[detailed description]
