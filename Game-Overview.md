@@ -23,7 +23,7 @@ Player repeats filling up **Revenge Bar**.
 ### Third Phase - Bone Phase
 When reviving second time, player can choose next skill from **Bone skills**
 
-At this point, whatever his skill choice is, player will make a **Super skill*.
+At this point, whatever his skill choice is, player will make a **Super skill**.
 
 Player repeats filling up **Revenge Bar**.
 
