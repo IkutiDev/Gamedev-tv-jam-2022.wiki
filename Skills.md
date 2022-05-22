@@ -25,28 +25,68 @@ Inspiration: Diablo 2/3, Paladin/Crusader Blessed Hammer
 [inspiration - game name, skill name, additional info]
 
 ### Skill 2
-[detailed description]
+[detailed description] <br />
+[type - Projectile / Aura] <br />
+[important information] <br />
+[damage - low/moderate/high] <br />
+[cooldown - long/moderate/short] <br />
+[inspiration - game name, skill name, additional info]
 
 ## Meat Skills
 ### Skill 3
-[detailed description]
+[detailed description] <br />
+[type - Projectile / Aura] <br />
+[important information] <br />
+[damage - low/moderate/high] <br />
+[cooldown - long/moderate/short] <br />
+[inspiration - game name, skill name, additional info]
 
 ### Skill 4
-[detailed description]
+[detailed description] <br />
+[type - Projectile / Aura] <br />
+[important information] <br />
+[damage - low/moderate/high] <br />
+[cooldown - long/moderate/short] <br />
+[inspiration - game name, skill name, additional info]
 
 ## Bone Skills
 ### Skill 5
-[detailed description]
+[detailed description] <br />
+[type - Projectile / Aura] <br />
+[important information] <br />
+[damage - low/moderate/high] <br />
+[cooldown - long/moderate/short] <br />
+[inspiration - game name, skill name, additional info]
 
 ### Skill 6
-[detailed description]
+[detailed description] <br />
+[type - Projectile / Aura] <br />
+[important information] <br />
+[damage - low/moderate/high] <br />
+[cooldown - long/moderate/short] <br />
+[inspiration - game name, skill name, additional info]
 
 ## Super Skills
 ### Skill 7
-[detailed description]
+[detailed description] <br />
+[type - Projectile / Aura] <br />
+[important information] <br />
+[damage - low/moderate/high] <br />
+[cooldown - long/moderate/short] <br />
+[inspiration - game name, skill name, additional info]
 
 ### Skill 8
-[detailed description]
+[detailed description] <br />
+[type - Projectile / Aura] <br />
+[important information] <br />
+[damage - low/moderate/high] <br />
+[cooldown - long/moderate/short] <br />
+[inspiration - game name, skill name, additional info]
 
 ### Skill 9
-[detailed description]
+[detailed description] <br />
+[type - Projectile / Aura] <br />
+[important information] <br />
+[damage - low/moderate/high] <br />
+[cooldown - long/moderate/short] <br />
+[inspiration - game name, skill name, additional info]
