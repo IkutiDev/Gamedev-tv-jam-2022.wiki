@@ -21,7 +21,11 @@ Projectile has set  <br />
 Projectile type. <br />
 High damage. <br />
 High cooldown. <br />
+![obraz](https://user-images.githubusercontent.com/37908055/169712848-a4ecf39a-0131-41ab-a773-8ff767fc72e4.png)
+
 [inspiration - game name, skill name, additional info]
+
+### 
 
 # Skills
 ## Flesh Skills
