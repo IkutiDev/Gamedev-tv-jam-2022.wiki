@@ -1,12 +1,12 @@
 # To be allocated / Skill ideas
-### Garlic
+### 1. Garlic
 Deals damage around player in circle shape. <br />
 Aura type. <br />
 Low damage. <br />
 Short cooldown. <br />
 Inspiration: Vampire Survivors, Garlic weapon.
 
-### Spiral
+### 2. Spiral
 Deals damage to [first enemy/all enemies] in spiral trajectory from the start point. <br />
 Doesn't move with player. <br />
 Projectile type. <br />
@@ -14,7 +14,7 @@ Moderate damage. <br />
 Moderate cooldown. <br />
 Inspiration: Diablo 2/3, Paladin/Crusader Blessed Hammer.
 
-### Clock
+### 3. Clock
 Spawns a projectiles around player in clockwise sequence starting from 12 o'clock. <br />
 Projectile has set  <br />
 Projectile type. <br />
@@ -23,7 +23,7 @@ Long cooldown. <br />
 ![obraz](https://user-images.githubusercontent.com/37908055/169712848-a4ecf39a-0131-41ab-a773-8ff767fc72e4.png)
 [inspiration - game name, skill name, additional info]
 
-### Blood Bomb
+### 4. Blood Bomb
 Throws a projectile at enemy from player position. When projectile hits, it explodes and leaves a AOE zone dealing continuos damage. <br />
 Projectile <br />
 Lands at initial enemy position <br />
@@ -31,7 +31,7 @@ Moderate damage. <br />
 Long cooldown. <br />
 [inspiration - game name, skill name, additional info]
 
-### Bonemerang
+### 5. Bonemerang
 Throws a projectile in front of player sprite. Projectile follows boomerang-like trajectory while returning to player.
 Projectile <br />
 Returns to player. <br />
