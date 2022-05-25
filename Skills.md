@@ -40,12 +40,12 @@ Moderate cooldown. <br />
 Inspration: https://www.youtube.com/watch?v=MJN3aVb-uJ0 <br />
 ![obraz](https://user-images.githubusercontent.com/37908055/170243718-b90fe954-1101-4a0f-b6b2-42cb3073eb4d.png)
 
-### Whip
+### 6. Whip
 
-### Blood trail
+### 7. Blood trail
 Player leaves a trail of boiling blood after him. Deals damage over time. Over time trail shrinks.
 
-### Bone shotgun/gatling gun
+### 8. Bone shotgun/gatling gun
 Shoot a bunch of projectiles that bounce few times.
 
 # Skills
