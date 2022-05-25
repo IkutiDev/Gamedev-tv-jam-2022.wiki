@@ -31,6 +31,17 @@ Moderate damage. <br />
 Long cooldown. <br />
 [inspiration - game name, skill name, additional info]
 
+### Bonemerang
+Throws a projectile in front of player sprite. Projectile follows boomerang-like trajectory while returning to player.
+Projectile <br />
+Returns to player. <br />
+Moderate damage. <br />
+Moderate cooldown. <br />
+Inspration: https://www.youtube.com/watch?v=MJN3aVb-uJ0 <br />
+![obraz](https://user-images.githubusercontent.com/37908055/170243718-b90fe954-1101-4a0f-b6b2-42cb3073eb4d.png)
+
+
+
 ### 
 
 # Skills
