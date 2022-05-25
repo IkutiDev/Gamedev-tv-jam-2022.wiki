@@ -45,8 +45,11 @@ Inspration: https://www.youtube.com/watch?v=MJN3aVb-uJ0 <br />
 ### 7. Blood trail
 Player leaves a trail of boiling blood after him. Deals damage over time. Over time trail shrinks.
 
-### 8. Bone shotgun/gatling gun
+### 8. Bone gatling gun
 Shoot a bunch of projectiles that bounce few times.
+
+### 9. Brain/Hearth/Feet
+Chooses random effects between freezing enemies, killing enemies and healing player.
 
 # Skills
 ## Flesh Skills
