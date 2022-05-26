@@ -41,15 +41,32 @@ Inspration: https://www.youtube.com/watch?v=MJN3aVb-uJ0 <br />
 ![obraz](https://user-images.githubusercontent.com/37908055/170243718-b90fe954-1101-4a0f-b6b2-42cb3073eb4d.png)
 
 ### 6. Whip
+Implemented, todo later.
 
 ### 7. Blood trail
-Player leaves a trail of boiling blood after him. Deals damage over time. Over time trail shrinks.
+Player leaves a trail of boiling blood after him. Deals damage over time. Over time trail shrinks. <br />
+Aura <br />
+Blood trails are a circle shapes pools. <br />
+Moderate damage. <br />
+Short cooldown. <br />
+[inspiration - game name, skill name, additional info]
 
 ### 8. Bone gatling gun
-Shoot a bunch of projectiles that bounce few times.
+Constantly shoot projectiles at random enemies that bounces to next enemy. <br />
+Projectile <br />
+Next target is chosen randomly, if other enemy is hit first, projectile finds a new target. <br />
+Moderate damage <br />
+Short cooldown <br />
+[inspiration - game name, skill name, additional info]
 
-### 9. Brain/Hearth/Feet
-Chooses random effects between freezing enemies, killing enemies and healing player.
+### 9. Brain/Hearth/Feet tarot
+Chooses one random effect between: <br />
+1. Freezing - freezes all enemies <br />
+2. Killing - kills all enemies and our current projectiles on screen <br />
+3. Healing - fully heals player <br />
+Aura <br />
+Long cooldown <br />
+[inspiration - game name, skill name, additional info]
 
 # Skills
 ## Flesh Skills
