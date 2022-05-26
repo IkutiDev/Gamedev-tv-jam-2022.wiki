@@ -60,7 +60,7 @@ Short cooldown <br />
 [inspiration - game name, skill name, additional info]
 
 ### 9. Brain/Hearth/Feet tarot
-Chooses one random effect between: <br />
+Chooses one random effect between:
 1. Freezing - freezes all enemies
 1. Killing - kills all enemies and our current projectiles on screen
 1. Healing - fully heals player
