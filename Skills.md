@@ -1,12 +1,12 @@
 # To be allocated / Skill ideas
-### 1. Garlic
+### 1. Garlic - DONE
 Deals damage around player in circle shape. <br />
 Aura type. <br />
 Low damage. <br />
 Short cooldown. <br />
 Inspiration: Vampire Survivors, Garlic weapon.
 
-### 2. Spiral
+### 2. Spiral - DONE
 Deals damage to [first enemy/all enemies] in spiral trajectory from the start point. <br />
 Doesn't move with player. <br />
 Projectile type. <br />
@@ -23,7 +23,7 @@ Long cooldown. <br />
 ![obraz](https://user-images.githubusercontent.com/37908055/169712848-a4ecf39a-0131-41ab-a773-8ff767fc72e4.png)
 [inspiration - game name, skill name, additional info]
 
-### 4. Blood Bomb
+### 4. Blood Bomb - DONE
 Throws a projectile at enemy from player position. When projectile hits, it explodes and leaves a AOE zone dealing continuos damage. <br />
 Projectile <br />
 Lands at initial enemy position <br />
@@ -31,7 +31,7 @@ Moderate damage. <br />
 Long cooldown. <br />
 [inspiration - game name, skill name, additional info]
 
-### 5. Bonemerang
+### 5. Bonemerang - DONE
 Throws a projectile in front of player sprite. Projectile follows boomerang-like trajectory while returning to player.
 Projectile <br />
 Returns to player. <br />
@@ -40,7 +40,7 @@ Moderate cooldown. <br />
 Inspration: https://www.youtube.com/watch?v=MJN3aVb-uJ0 <br />
 ![obraz](https://user-images.githubusercontent.com/37908055/170243718-b90fe954-1101-4a0f-b6b2-42cb3073eb4d.png)
 
-### 6. Whip
+### 6. Whip - DONE
 Implemented, todo later.
 
 ### 7. Blood trail
@@ -51,8 +51,8 @@ Moderate damage. <br />
 Short cooldown. <br />
 [inspiration - game name, skill name, additional info]
 
-### 8. Bone gatling gun
-Constantly shoot projectiles at random enemies that bounces to next enemy. <br />
+### 8. Bone shotgun
+Shoot a bunch of projectiles at random enemies that bounces once or twice to next enemy. <br />
 Projectile <br />
 Next target is chosen randomly, if other enemy is hit first, projectile finds a new target. <br />
 Moderate damage <br />
