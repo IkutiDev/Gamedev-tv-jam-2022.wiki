@@ -14,7 +14,7 @@ Moderate damage. <br />
 Moderate cooldown. <br />
 Inspiration: Diablo 2/3, Paladin/Crusader Blessed Hammer.
 
-### 3. Clock
+### 3. Clock - DONE
 Spawns a projectiles around player in clockwise sequence starting from 12 o'clock. <br />
 Projectile has set  <br />
 Projectile type. <br />
