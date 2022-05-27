@@ -43,7 +43,7 @@ Inspration: https://www.youtube.com/watch?v=MJN3aVb-uJ0 <br />
 ### 6. Whip - DONE
 Implemented, todo later.
 
-### 7. Blood trail
+### 7. Blood trail - DONE
 Player leaves a trail of boiling blood after him. Deals damage over time. Over time trail shrinks. <br />
 Aura <br />
 Blood trails are a circle shapes pools. <br />
