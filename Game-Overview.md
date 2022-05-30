@@ -27,7 +27,7 @@ At this point, whatever his skill choice is, player will make a **Super skill**.
 
 Player repeats filling up **Revenge Bar**.
 
-### Fourth Phase - Ghost/Wraith Phase
+### Fourth Phase - Wraith Phase
 When reviving third time, player can choose next skill from all of the previous phases that were not chosen before.
 
 At this point, player can't revive any more, but still keeps filling up **Revenge Bar**.
@@ -39,21 +39,29 @@ After filling **Revenge Bar**, the last boss is triggered and spawns ahead of pl
 **Garlic** - Deals damage to enemies around in circle shape <br />
 [Go to full description ->](https://github.com/IkutiDev/Gamedev-tv-jam-2022/wiki/Skills#garlic)
 
-[Skill name] - [short description] [link to full description] <br />
+**Whip** - Deals damage in front of player <br />
+[Go to full description ->](https://github.com/IkutiDev/Gamedev-tv-jam-2022/wiki/Skills#whip)
 
 ### Meat Skills
-[Skill name] - [short description] [link to full description] <br />
+**Meat Mallet** - Deals damage to all enemies in spiral trajectory from the start point.  <br />
+[Go to full description ->](https://github.com/IkutiDev/Gamedev-tv-jam-2022/wiki/Skills#meat-mallet)
 
-[Skill name] - [short description] [link to full description] <br />
+**Blood Bomb** - Throws a projectile at enemy from player position. When projectile hits, it explodes and leaves a AOE zone dealing continuos damage.  <br />
+[Go to full description ->](https://github.com/IkutiDev/Gamedev-tv-jam-2022/wiki/Skills#blood-bomb)
 
 ### Bone Skills
-[Skill name] - [short description] [link to full description] <br />
+**Death O'Clock** - Spawns a projectiles around player in clockwise sequence starting from 12 o'clock.  <br />
+[Go to full description ->](https://github.com/IkutiDev/Gamedev-tv-jam-2022/wiki/Skills#death-oclock)
 
-[Skill name] - [short description] [link to full description] <br />
+**Bonemerang** - Throws a projectile in front of player sprite. Projectile follows boomerang-like trajectory while returning to player.  <br />
+[Go to full description ->](https://github.com/IkutiDev/Gamedev-tv-jam-2022/wiki/Skills#bonemerang)
 
 ### Super Skills
-[Skill name] - [short description] [link to full description] <br />
+**Blood trail** - Player leaves a trail of boiling blood after him. Deals damage over time. Over time trail shrinks.  <br />
+[Go to full description ->](https://github.com/IkutiDev/Gamedev-tv-jam-2022/wiki/Skills#blood-trail)
 
-[Skill name] - [short description] [link to full description] <br />
+**Bonestorm** - Shoot a bunch of projectiles at random enemies that bounces once or twice to next enemy. <br />
+[Go to full description ->](https://github.com/IkutiDev/Gamedev-tv-jam-2022/wiki/Skills#bonestorm)
 
-[Skill name] - [short description] [link to full description] <br />
+**Tarot** - Chooses one random effect. <br />
+[Go to full description ->](https://github.com/IkutiDev/Gamedev-tv-jam-2022/wiki/Skills#tarot)
