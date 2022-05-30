@@ -12,7 +12,7 @@ Implemented, description to-do later.
 
 ## Meat Skills
 ### Meat Mallet
-Deals damage to [first enemy/all enemies] in spiral trajectory from the start point. <br />
+Deals damage to all enemies in spiral trajectory from the start point. <br />
 Doesn't move with player. <br />
 Projectile type. <br />
 Moderate damage. <br />
@@ -27,7 +27,7 @@ Moderate damage. <br />
 Long cooldown. <br />
 
 ## Bone Skills
-### Clock
+### Death O'Clock
 Spawns a projectiles around player in clockwise sequence starting from 12 o'clock. <br />
 Projectile has set  <br />
 Projectile type. <br />
